@@ -24,8 +24,8 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "This week offers a golden opportunity for India's top women shuttlers to clinch prestigious home titles and solidify their growing international presence.",
-  "summary": "India's campaign at the Syed Modi International has reached a thrilling climax, with two strong contenders making it to Saturday's finals. Rising star Tanvi Sharma, the second seed in Women's Singles, has been particularly impressive, battling through a tough semifinal against compatriot Unnati Hooda to secure her spot. She now faces Thailand's Supanida Katethong in a bid for her second title of the year.\n\nMeanwhile, the top-seeded Women's Doubles pair of Treesa Jolly and Gayatri Gopichand have also lived up to their billing, advancing to the final as they chase a remarkable hat-trick of titles at this Super 300 event. Their consistent performance underscores their dominance on home turf. While the spotlight shines on these finalists, Men's Singles saw an early exit for HS Prannoy, who fell in the opening round. The performances of other Indian shuttlers like Tanvi Patri and the Men's Doubles pair of Arjun & Hariharan, who navigated qualifiers, will be crucial for building depth in the national squad.",
+  "stakes": "This Super 300 event offered India's emerging talents a crucial platform to test their mettle and gain valuable experience, even as title hopes slipped away in the finals.",
+  "summary": "India's campaign at the Syed Modi International, a Super 300 event, concluded today with a mixed bag of results. The spotlight was firmly on two of India's brightest prospects, with Women's Doubles top seeds Treesa Jolly and Gayatri Gopichand, alongside Women's Singles second seed Tanvi Sharma, reaching their respective finals. Both pairs fought valiantly but ultimately fell at the final hurdle, unable to convert their strong runs into titles. For Tanvi, this marks her second Super 300 final of the year, a testament to her consistent form.\n\nWhile the finalists showcased India's emerging talent, other notable entries faced earlier exits or had less prominent runs. Men's Singles player HS Prannoy, a familiar face on the circuit, was dispatched in the opening round. The tournament also saw participation from promising talents like Tanvi Patri and the Men's Doubles pair of Arjun and Hariharan, though their journeys concluded without making deeper inroads into the draw.",
   "indiaContingent": [
     {
       "playerSlug": "treesa-gayatri",
@@ -33,14 +33,14 @@
       "discipline": "Women's Doubles",
       "seed": 1,
       "rank": 19,
-      "draw": "Finals — TBD",
+      "draw": "Finals lost",
       "note": "Chasing a title hat-trick"
     },
     {
       "name": "Tanvi Sharma",
       "discipline": "Women's Singles",
       "seed": 2,
-      "draw": "Finals vs Supanida Katethong (THA)",
+      "draw": "Finals lost to Supanida Katethong (THA)",
       "note": "Second seed on home turf"
     },
     {
