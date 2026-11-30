@@ -24,24 +24,24 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "This Super 300 event offered India's emerging talents a crucial platform to test their mettle and gain valuable experience, even as title hopes slipped away in the finals.",
-  "summary": "India's campaign at the Syed Modi International, a Super 300 event, concluded today with a mixed bag of results. The spotlight was firmly on two of India's brightest prospects, with Women's Doubles top seeds Treesa Jolly and Gayatri Gopichand, alongside Women's Singles second seed Tanvi Sharma, reaching their respective finals. Both pairs fought valiantly but ultimately fell at the final hurdle, unable to convert their strong runs into titles. For Tanvi, this marks her second Super 300 final of the year, a testament to her consistent form.\n\nWhile the finalists showcased India's emerging talent, other notable entries faced earlier exits or had less prominent runs. Men's Singles player HS Prannoy, a familiar face on the circuit, was dispatched in the opening round. The tournament also saw participation from promising talents like Tanvi Patri and the Men's Doubles pair of Arjun and Hariharan, though their journeys concluded without making deeper inroads into the draw.",
+  "stakes": "This week at the Syed Modi International underscored India's growing depth in badminton, with young talents and established pairs making deep runs, despite narrowly missing out on home titles.",
+  "summary": "India's campaign at the Syed Modi International concluded with a mix of promise and heartbreak. The home contingent saw two strong contenders—the top-seeded women's doubles pair of **Treesa Jolly & Gayatri Gopichand** and the talented teenage singles player **Tanvi Sharma**—reach their respective finals. Both pairs fought valiantly, winning their first games in the title clashes, but ultimately couldn't sustain their momentum, falling at the final hurdle. It was a tough finish for Treesa and Gayatri, who were chasing a hat-trick of titles at this Super 300 event.\n\nMeanwhile, in men's singles, **HS Prannoy** faced an early exit, unable to progress past the opening round. While the tournament didn't yield any titles for India, the strong showing by the young Tanvi Sharma and the consistent performance of Treesa & Gayatri highlight the depth and potential within the Indian badminton circuit. The experience gained, particularly for the younger players, will be invaluable as they look towards future challenges.",
   "indiaContingent": [
     {
       "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
       "seed": 1,
-      "rank": 19,
+      "rank": 17,
       "draw": "Finals lost",
-      "note": "Chasing a title hat-trick"
+      "note": "Fell short of title hat-trick"
     },
     {
       "name": "Tanvi Sharma",
       "discipline": "Women's Singles",
       "seed": 2,
       "draw": "Finals lost to Supanida Katethong (THA)",
-      "note": "Second seed on home turf"
+      "note": "Runner-up on home turf"
     },
     {
       "playerSlug": "hs-prannoy",
@@ -49,7 +49,7 @@
       "discipline": "Men's Singles",
       "rank": 24,
       "draw": "R32 lost to Zhe Ying Wu (CHN)",
-      "note": "Best known in men's singles"
+      "note": "Early exit for top Indian"
     },
     {
       "name": "Tanvi Patri",
