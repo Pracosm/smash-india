@@ -1,52 +1,62 @@
 [
   {
-    "slug": "syed-modi-international-heartbreak-for-tanvi-treesa-gayatri",
-    "kicker": "Match Report",
-    "title": "Syed Modi International: Heartbreak for Tanvi, Treesa-Gayatri in Finals",
-    "time": "Earlier Today",
-    "read": "3 min",
-    "importance_score": 8,
-    "indian_angle": "India's top women's doubles pair and a rising singles star reached the finals of a home international tournament, showcasing national talent.",
-    "summary": "Treesa Jolly and Gayatri Gopichand Pullela, along with teenager Tanvi Sharma, were unable to clinch titles at the Syed Modi International 2026, falling in their respective finals after winning their first games."
+    "slug": "gopichand-fumes-at-3-match-thomas-uber-cup-format",
+    "kicker": "Opinion",
+    "title": "Gopichand Fumes: New Thomas & Uber Cup Format Doesn't Test Badminton Depth",
+    "time": "3h ago",
+    "read": "2 min",
+    "importance_score": 6,
+    "indian_angle": "Pullela Gopichand, a prominent Indian badminton figure, criticizes the proposed format change for its potential impact on India's team depth.",
+    "summary": "Pullela Gopichand expresses strong disapproval of the proposed 3-match format for the Thomas & Uber Cup, arguing it does not adequately test a nation's badminton depth."
   },
   {
-    "slug": "india-finalizes-selection-for-asia-mixed-team-championships",
-    "kicker": "Preview",
-    "title": "India Finalizes Selection Criteria for Asia Mixed Team Championships 2027",
-    "time": "6d ago",
+    "slug": "new-delhi-to-host-2028-thomas-uber-cup-badminton",
+    "kicker": "Event",
+    "title": "New Delhi to Host 2028 Thomas & Uber Cup Badminton",
+    "time": "5d ago",
+    "read": "2 min",
+    "importance_score": 8,
+    "indian_angle": "India has been selected to host the prestigious BWF Thomas & Uber Cup in New Delhi in 2028, a significant boost for Indian badminton.",
+    "summary": "New Delhi has been announced as the host city for the 2028 BWF Thomas & Uber Cup, bringing one of badminton's premier team championships to India."
+  },
+  {
+    "slug": "senior-national-championships-eligibility-list-released",
+    "kicker": "Domestic",
+    "title": "Eligibility List Out for Senior National Badminton Championships 2026",
+    "time": "8d ago",
+    "read": "2 min",
+    "importance_score": 5,
+    "indian_angle": "The eligibility list for the Yonex-Sunrise 79th Inter State – Inter Zonal & 88th Senior National Badminton Championships 2026, a major domestic event, has been published.",
+    "summary": "The eligibility list for the upcoming Yonex-Sunrise 79th Inter State – Inter Zonal & 88th Senior National Badminton Championships 2026, scheduled for December in Bhubaneswar, Odisha, has been released."
+  },
+  {
+    "slug": "rakshitha-ramraj-upsets-world-no-4-chen-yufei",
+    "kicker": "Match Report",
+    "title": "Rakshitha Ramraj Topples World No. 4 Chen Yufei in Hong Kong Open Upset",
+    "time": "11d ago",
+    "read": "2 min",
+    "importance_score": 9,
+    "indian_angle": "Young Indian shuttler Rakshitha Ramraj achieved a stunning upset victory over former Olympic champion and World No. 4 Chen Yufei at the Hong Kong Open.",
+    "summary": "In a remarkable performance at the Hong Kong Open, Rakshitha Ramraj defeated former Olympic champion and World No. 4 Chen Yufei with a score of 21-18, 24-22, calling Yufei her 'biggest idol.'"
+  },
+  {
+    "slug": "pv-sindhu-re-enters-world-top-5-rankings",
+    "kicker": "Ranking",
+    "title": "PV Sindhu Re-Enters World Top 5 in BWF Rankings After Four Years",
+    "time": "12d ago",
     "read": "2 min",
     "importance_score": 7,
-    "indian_angle": "The selection criteria for the Indian team participating in the Badminton Asia Mixed Team Championships 2027 have been released, outlining the path for national players to represent India.",
-    "summary": "The Badminton Association of India has published the selection criteria for the national team set to compete in the Badminton Asia Mixed Team Championships in 2027, guiding player preparation and trials."
-  },
-  {
-    "slug": "eligibility-lists-released-for-senior-national-championships",
-    "kicker": "Domestic",
-    "title": "Eligibility Lists Released for Senior National Badminton Championships",
-    "time": "1w ago",
-    "read": "2 min",
-    "importance_score": 6,
-    "indian_angle": "The eligibility lists for the Yonex-Sunrise 79th Inter State – Inter Zonal & 88th Senior National Badminton Championships 2026 have been published, setting the stage for India's premier domestic tournament.",
-    "summary": "The Badminton Association of India has released the eligibility lists for the upcoming Senior National Badminton Championships, scheduled to be held in Bhubaneswar, Odisha, from December 17th to 24th, 2026."
-  },
-  {
-    "slug": "india-invites-bids-to-host-additional-bwf-challenge-events",
-    "kicker": "Domestic",
-    "title": "India Invites Bids to Host Additional BWF International Challenge Events",
-    "time": "1w ago",
-    "read": "2 min",
-    "importance_score": 6,
-    "indian_angle": "India is inviting proposals to host two more BWF Grade 3 International Challenge tournaments from 2027 to 2029, potentially increasing opportunities for Indian players on home soil.",
-    "summary": "The Badminton Association of India has issued an invitation for organizations to bid for hosting two additional BWF Grade 3 International Challenge tournaments during the 2027-2029 period, aiming to expand India's presence on the international badminton circuit."
+    "indian_angle": "Indian star PV Sindhu has climbed back into the world's top 5 in the BWF rankings, a milestone she last achieved four years ago.",
+    "summary": "Four years after her last appearance, two-time Olympic medalist PV Sindhu has re-entered the world's top 5 in the latest BWF rankings, showcasing her consistent performance."
   },
   {
     "slug": "bai-elections-scheduled-for-december-26-in-guwahati",
     "kicker": "Domestic",
     "title": "BAI Elections Scheduled for December 26 in Guwahati",
-    "time": "2w ago",
-    "read": "1 min",
+    "time": "20d ago",
+    "read": "2 min",
     "importance_score": 5,
-    "indian_angle": "The forthcoming elections for the Badminton Association of India will determine the leadership for the sport's governing body in the country.",
-    "summary": "The Badminton Association of India has announced that its elections will take place on December 26, 2026, in Guwahati, a key event for the sport's administration."
+    "indian_angle": "The Badminton Association of India has announced that its forthcoming elections will be held on December 26, 2026, in Guwahati.",
+    "summary": "The Badminton Association of India (BAI) is set to hold its elections on December 26, 2026, in Guwahati, as announced in a recent circular."
   }
 ]
