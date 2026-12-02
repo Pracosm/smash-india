@@ -1,22 +1,12 @@
 [
   {
-    "slug": "guwahati-masters",
-    "date": "DEC 01",
-    "name": "Guwahati Masters",
-    "grade": "Super 100",
-    "city": "Guwahati",
-    "flag": "🇮🇳",
-    "soon": true,
-    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/calendar/"
-  },
-  {
     "slug": "odisha-masters",
     "date": "DEC 08",
     "name": "Odisha Masters",
     "grade": "Super 100",
     "city": "Cuttack",
     "flag": "🇮🇳",
-    "soon": false,
+    "soon": true,
     "bwfUrl": "https://bwfworldtour.bwfbadminton.com/calendar/"
   },
   {

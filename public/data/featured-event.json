@@ -1,19 +1,19 @@
 {
-  "slug": "syed-modi-international",
-  "name": "Syed Modi International",
+  "slug": "odisha-masters",
+  "name": "Odisha Masters",
   "edition": "2026",
-  "fullName": "Syed Modi International",
-  "grade": "Super 300",
-  "city": "Lucknow",
+  "fullName": "Odisha Masters",
+  "grade": "Super 100",
+  "city": "Cuttack",
   "flag": "🇮🇳",
-  "dates": "Nov 24 – Nov 29, 2026",
-  "startsAt": "2026-11-24T09:00:00+05:30",
-  "endsAt": "2026-11-30T03:30:00.000Z",
+  "dates": "Dec 8 – Dec 13, 2026",
+  "startsAt": "2026-12-08T09:00:00+05:30",
+  "endsAt": "2026-12-14T03:30:00.000Z",
   "drawSize": 32,
   "disciplines": 5,
-  "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5274/syed-modi-india-international-2026/results/",
+  "bwfUrl": "https://bwfworldtour.bwfbadminton.com/calendar/",
   "venue": {
-    "name": "Babu Banarasi Das Indoor Stadium",
+    "name": "Jawaharlal Nehru Indoor Stadium",
     "blurb": ""
   },
   "broadcasters": [
@@ -24,44 +24,50 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "This week at the Syed Modi International underscored India's growing depth in badminton, with young talents and established pairs making deep runs, despite narrowly missing out on home titles.",
-  "summary": "India's campaign at the Syed Modi International concluded with a mix of promise and heartbreak. The home contingent saw two strong contenders—the top-seeded women's doubles pair of **Treesa Jolly & Gayatri Gopichand** and the talented teenage singles player **Tanvi Sharma**—reach their respective finals. Both pairs fought valiantly, winning their first games in the title clashes, but ultimately couldn't sustain their momentum, falling at the final hurdle. It was a tough finish for Treesa and Gayatri, who were chasing a hat-trick of titles at this Super 300 event.\n\nMeanwhile, in men's singles, **HS Prannoy** faced an early exit, unable to progress past the opening round. While the tournament didn't yield any titles for India, the strong showing by the young Tanvi Sharma and the consistent performance of Treesa & Gayatri highlight the depth and potential within the Indian badminton circuit. The experience gained, particularly for the younger players, will be invaluable as they look towards future challenges.",
+  "stakes": "With no confirmed Indian entries yet, the stakes for India at the Odisha Masters are currently undefined.",
+  "summary": "The Odisha Masters, a Super 100 event, is set to kick off next week in Cuttack, but as of now, there's no official word on the participation of India's top-ranked shuttlers. With the draw yet to be released, the focus remains on who from the Indian contingent will ultimately make their way to the home turf event. Typically, Super 100 tournaments offer a crucial platform for emerging talents and those looking to climb the rankings ladder, rather than the established stars who often target higher-grade events.",
   "indiaContingent": [
     {
-      "playerSlug": "treesa-gayatri",
+      "name": "PV Sindhu",
+      "discipline": "Women's Singles",
+      "rank": 6,
+      "draw": "R32 — TBD",
+      "note": "Potential top seed"
+    },
+    {
+      "name": "Satwik & Chirag",
+      "discipline": "Men's Doubles",
+      "rank": 6,
+      "draw": "R32 — TBD",
+      "note": "Top-ranked Indian pair"
+    },
+    {
+      "name": "Lakshya Sen",
+      "discipline": "Men's Singles",
+      "rank": 11,
+      "draw": "R32 — TBD",
+      "note": "Seeking consistent form"
+    },
+    {
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "seed": 1,
-      "rank": 17,
-      "draw": "Finals lost",
-      "note": "Fell short of title hat-trick"
+      "rank": 20,
+      "draw": "R32 — TBD",
+      "note": "Building momentum"
     },
     {
-      "name": "Tanvi Sharma",
-      "discipline": "Women's Singles",
-      "seed": 2,
-      "draw": "Finals lost to Supanida Katethong (THA)",
-      "note": "Runner-up on home turf"
-    },
-    {
-      "playerSlug": "hs-prannoy",
       "name": "HS Prannoy",
       "discipline": "Men's Singles",
       "rank": 24,
-      "draw": "R32 lost to Zhe Ying Wu (CHN)",
-      "note": "Early exit for top Indian"
+      "draw": "R32 — TBD",
+      "note": "Veteran presence"
     },
     {
-      "name": "Tanvi Patri",
+      "name": "Malvika Bansod",
       "discipline": "Women's Singles",
+      "rank": 31,
       "draw": "R32 — TBD",
-      "note": "Youth Olympics silver medallist, qualified"
-    },
-    {
-      "name": "Arjun & Hariharan",
-      "discipline": "Men's Doubles",
-      "draw": "R32 — TBD",
-      "note": "Survived qualifiers scare"
+      "note": "Home turf advantage"
     }
   ]
 }
