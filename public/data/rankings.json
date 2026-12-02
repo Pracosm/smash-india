@@ -1,19 +1,5 @@
 [
   {
-    "disc": "Women's Singles",
-    "name": "P. V. Sindhu",
-    "rank": 6,
-    "move": "same",
-    "pts": "74,421"
-  },
-  {
-    "disc": "Men's Doubles",
-    "name": "Satwik & Chirag",
-    "rank": 6,
-    "move": "same",
-    "pts": "78,251"
-  },
-  {
     "disc": "Men's Singles",
     "name": "Lakshya Sen",
     "rank": 11,
@@ -22,10 +8,24 @@
   },
   {
     "disc": "Women's Singles",
+    "name": "P. V. Sindhu",
+    "rank": 6,
+    "move": "same",
+    "pts": "74,421"
+  },
+  {
+    "disc": "Women's Singles",
     "name": "Tanvi Sharma",
     "rank": 20,
     "move": "same",
     "pts": "50,315"
+  },
+  {
+    "disc": "Men's Doubles",
+    "name": "Satwik & Chirag",
+    "rank": 5,
+    "move": "same",
+    "pts": "78,251"
   },
   {
     "disc": "Women's Doubles",
