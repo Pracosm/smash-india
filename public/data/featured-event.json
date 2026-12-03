@@ -24,10 +24,19 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "With no confirmed Indian entries yet, the stakes for India at the Odisha Masters are currently undefined.",
-  "summary": "The Odisha Masters, a Super 100 event, is set to kick off next week in Cuttack, but as of now, there's no official word on the participation of India's top-ranked shuttlers. With the draw yet to be released, the focus remains on who from the Indian contingent will ultimately make their way to the home turf event. Typically, Super 100 tournaments offer a crucial platform for emerging talents and those looking to climb the rankings ladder, rather than the established stars who often target higher-grade events.",
+  "stakes": "The Odisha Masters offers India's top stars a vital chance to build momentum and capture crucial ranking points on home soil.",
+  "summary": "As the badminton circuit moves to Cuttack for the Odisha Masters, India brings an experienced and determined squad eager to make a strong impact on home turf. Leading the charge are marquee names like PV Sindhu and the dynamic men's doubles pair of Satwiksairaj Rankireddy and Chirag Shetty, both looking to translate their high world rankings into deep tournament runs. \n\nAt the same time, this Super 100 event serves as a crucial platform for players like Lakshya Sen, HS Prannoy, and Malvika Bansod to find vital rhythm and fine-tune their competitive edge. With a mix of seasoned veterans and rising stars, the Indian contingent carries significant expectations as they prepare to battle through the opening rounds.",
   "indiaContingent": [
     {
+      "playerSlug": "satwik-chirag",
+      "name": "Satwik & Chirag",
+      "discipline": "Men's Doubles",
+      "rank": 5,
+      "draw": "R32 — TBD",
+      "note": "Top-ranked Indian pair"
+    },
+    {
+      "playerSlug": "pv-sindhu",
       "name": "PV Sindhu",
       "discipline": "Women's Singles",
       "rank": 6,
@@ -35,13 +44,7 @@
       "note": "Potential top seed"
     },
     {
-      "name": "Satwik & Chirag",
-      "discipline": "Men's Doubles",
-      "rank": 6,
-      "draw": "R32 — TBD",
-      "note": "Top-ranked Indian pair"
-    },
-    {
+      "playerSlug": "lakshya-sen",
       "name": "Lakshya Sen",
       "discipline": "Men's Singles",
       "rank": 11,
@@ -49,13 +52,15 @@
       "note": "Seeking consistent form"
     },
     {
+      "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "rank": 20,
+      "rank": 18,
       "draw": "R32 — TBD",
       "note": "Building momentum"
     },
     {
+      "playerSlug": "hs-prannoy",
       "name": "HS Prannoy",
       "discipline": "Men's Singles",
       "rank": 24,
@@ -63,6 +68,7 @@
       "note": "Veteran presence"
     },
     {
+      "playerSlug": "malvika-bansod",
       "name": "Malvika Bansod",
       "discipline": "Women's Singles",
       "rank": 31,
