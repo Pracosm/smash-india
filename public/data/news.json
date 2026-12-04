@@ -1,32 +1,42 @@
 [
   {
-    "slug": "gagan-narang-unopposed-rise-to-indian-olympic-association-chief",
-    "kicker": "Feature",
-    "title": "Gagan Narang's Unopposed Rise to Indian Olympic Association Chief",
-    "time": "Yesterday",
-    "read": "4 min",
-    "importance_score": 7,
-    "indian_angle": "Olympic medalist shooter Gagan Narang takes charge of the IOA, steering India toward hosting the 2036 Olympics.",
-    "summary": "Shooter Gagan Narang assumes the top post succeeding P.T. Usha, overseeing future multi-sport events and upcoming Olympic bids."
-  },
-  {
-    "slug": "india-goes-down-to-great-britain-and-croatia-in-ittf-mixed-team-world-cup",
+    "slug": "guwahati-masters-2026-tanvi-anmol-isharani-reach-semifinals",
     "kicker": "Match Report",
-    "title": "India Suffers Setbacks Against Great Britain and Croatia at ITTF Mixed Team World Cup",
+    "title": "Guwahati Masters 2026: Tanvi, Anmol, Isharani enter semifinals; Ashmita bows out",
     "time": "Yesterday",
     "read": "3 min",
-    "importance_score": 5,
-    "indian_angle": "Indian paddlers face a crucial upcoming clash against Brazil to keep their Stage II qualification hopes alive.",
-    "summary": "The Indian contingent experienced tough losses in the ITTF Mixed Team World Cup, making their next group match against Brazil a must-win encounter."
+    "importance_score": 7,
+    "indian_angle": "Indian singles players advance deep into the home tournament while others fall short in the quarterfinals.",
+    "summary": "Indian shuttlers Tanvi Sharma, Anmol Kharb, and Isharani Baruah progressed to the semifinals of the Guwahati Masters 2026, though Ashmita Chaliha exited in the last eight alongside several compatriots."
+  },
+  {
+    "slug": "gagan-narang-takes-over-as-ioa-chief-as-pt-usha-exits",
+    "kicker": "Domestic",
+    "title": "Gagan Narang's unopposed rise to Indian Olympic Association chief",
+    "time": "1d ago",
+    "read": "4 min",
+    "importance_score": 6,
+    "indian_angle": "This leadership change at the top of Indian Olympic sports directly impacts the governance of badminton and other federations ahead of major international bids.",
+    "summary": "Olympic medalist shooter Gagan Narang takes over unopposed as Indian Olympic Association chief, succeeding P.T. Usha for a tenure that will oversee upcoming major multi-sport games."
   },
   {
     "slug": "hockey-india-elections-rp-singh-bhola-nath-front-runners",
     "kicker": "Domestic",
-    "title": "Hockey India Elections Set Stage as R.P. Singh Emerges Front-Runner",
-    "time": "Yesterday",
+    "title": "Hockey India Elections: R.P. Singh, Bhola Nath front-runners",
+    "time": "1d ago",
     "read": "3 min",
     "importance_score": 4,
-    "indian_angle": "Administrative changes at Hockey India will directly shape the future governance and development of the national sport.",
-    "summary": "With Dilip Tirkey stepping aside, R.P. Singh is poised to take over as Hockey India president following predictable electoral outcomes."
+    "indian_angle": "Although about hockey, it highlights major administrative shifts in prominent Indian national sports federations.",
+    "summary": "R.P. Singh is poised to become Hockey India president with Dilip Tirkey stepping aside, marking predictable outcomes in the latest national sports elections."
+  },
+  {
+    "slug": "india-goes-down-to-great-britain-and-croatia-in-ittf-mixed-team-world-cup",
+    "kicker": "Result",
+    "title": "India goes down to Great Britain and Croatia in ITTF Mixed Team World Cup",
+    "time": "2d ago",
+    "read": "3 min",
+    "importance_score": 5,
+    "indian_angle": "Indian teams are fighting hard on the global table tennis stage, needing a crucial win against Brazil to keep qualification hopes alive.",
+    "summary": "India suffered setbacks against Great Britain and Croatia at the ITTF Mixed Team World Cup, leaving their qualification campaign hanging on their next match against Brazil."
   }
 ]
