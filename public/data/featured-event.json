@@ -24,14 +24,14 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India's contingent looks to make home advantage count and secure valuable BWF ranking points in Cuttack.",
-  "summary": "The Odisha Masters gets underway in Cuttack with a strong Indian contingent looking to make their mark on home soil. Headlined by established stars and rising talents alike, the local hopefuls are eager to capitalize on familiar conditions at the Super 100 event. With draws still unfolding, players are gearing up for demanding early encounters as they chase crucial ranking points and momentum.",
+  "stakes": "India's contingent aims to leverage home conditions in Cuttack to capture crucial ranking points and titles at the Odisha Masters.",
+  "summary": "The Odisha Masters arrives in Cuttack as India's contingent looks to make their mark on home soil. Headlined by experienced campaigners and rising stars alike, the local roster enters the Super 100 event with an eye on building crucial momentum through the back half of the season—balancing the pressures of home expectations with the grind of the global tour.\n\nAs the tournament gets underway, the spotlight falls on India's seasoned stalwarts and energetic pairs to navigate the opening rounds cleanly. With ranking points and valuable match practice up for grabs, the contingent is poised to test their depth against a competitive international field under the Cuttack lights.",
   "indiaContingent": [
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
-      "rank": 4,
+      "rank": 5,
       "draw": "R32 — TBD",
       "note": "Top-ranked Indian pair"
     },
@@ -44,20 +44,20 @@
       "note": "Potential top seed"
     },
     {
-      "playerSlug": "lakshya-sen",
-      "name": "Lakshya Sen",
-      "discipline": "Men's Singles",
-      "rank": 10,
-      "draw": "R32 — TBD",
-      "note": "Seeking consistent form"
-    },
-    {
       "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "rank": 16,
+      "rank": 15,
       "draw": "R32 — TBD",
       "note": "Building momentum"
+    },
+    {
+      "playerSlug": "lakshya-sen",
+      "name": "Lakshya Sen",
+      "discipline": "Men's Singles",
+      "rank": 11,
+      "draw": "R32 — TBD",
+      "note": "Seeking consistent form"
     },
     {
       "playerSlug": "hs-prannoy",

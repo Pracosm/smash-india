@@ -1,22 +1,12 @@
 [
   {
-    "slug": "odisha-masters",
-    "date": "DEC 08",
-    "name": "Odisha Masters",
-    "grade": "Super 100",
-    "city": "Cuttack",
-    "flag": "🇮🇳",
-    "soon": true,
-    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/calendar/"
-  },
-  {
     "slug": "bwf-world-tour-finals",
     "date": "DEC 09",
     "name": "BWF World Tour Finals",
     "grade": "BWF Finals",
     "city": "Hangzhou",
     "flag": "🇨🇳",
-    "soon": false,
+    "soon": true,
     "bwfUrl": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026"
   }
 ]
