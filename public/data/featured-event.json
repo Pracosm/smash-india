@@ -24,14 +24,14 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India's contingent aims to leverage home conditions in Cuttack to capture crucial ranking points and titles at the Odisha Masters.",
-  "summary": "The Odisha Masters arrives in Cuttack as India's contingent looks to make their mark on home soil. Headlined by experienced campaigners and rising stars alike, the local roster enters the Super 100 event with an eye on building crucial momentum through the back half of the season—balancing the pressures of home expectations with the grind of the global tour.\n\nAs the tournament gets underway, the spotlight falls on India's seasoned stalwarts and energetic pairs to navigate the opening rounds cleanly. With ranking points and valuable match practice up for grabs, the contingent is poised to test their depth against a competitive international field under the Cuttack lights.",
+  "stakes": "A strong performance in Cuttack offers crucial ranking points and vital momentum for India's elite as the season hits a critical juncture.",
+  "summary": "The Odisha Masters arrives in Cuttack with an energetic Indian contingent looking to make their mark on home soil. Headlined by established stars and rising talents, the tournament provides a crucial stage for players seeking valuable ranking points and momentum during a demanding international calendar. \n\nWith players like PV Sindhu and Satwik & Chirag leading the charge alongside seasoned campaigners such as HS Prannoy and Lakshya Sen, the home contingent carries high expectations. Fans will be eager to see how the local favorites navigate the early rounds in pursuit of silverware.",
   "indiaContingent": [
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
-      "rank": 5,
+      "rank": 4,
       "draw": "R32 — TBD",
       "note": "Top-ranked Indian pair"
     },
@@ -44,20 +44,20 @@
       "note": "Potential top seed"
     },
     {
-      "playerSlug": "treesa-gayatri",
-      "name": "Treesa & Gayatri",
-      "discipline": "Women's Doubles",
-      "rank": 15,
-      "draw": "R32 — TBD",
-      "note": "Building momentum"
-    },
-    {
       "playerSlug": "lakshya-sen",
       "name": "Lakshya Sen",
       "discipline": "Men's Singles",
       "rank": 11,
       "draw": "R32 — TBD",
       "note": "Seeking consistent form"
+    },
+    {
+      "playerSlug": "treesa-gayatri",
+      "name": "Treesa & Gayatri",
+      "discipline": "Women's Doubles",
+      "rank": 18,
+      "draw": "R32 — TBD",
+      "note": "Building momentum"
     },
     {
       "playerSlug": "hs-prannoy",
