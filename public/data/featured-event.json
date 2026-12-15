@@ -24,14 +24,14 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India's contingent aims to leverage home conditions in Cuttack to capture crucial titles and valuable ranking points.",
-  "summary": "As the Odisha Masters unfolds in Cuttack, India's contingent takes center stage at a crucial juncture on the domestic and international calendar. With several top stars adjusting their focus following recent grueling stretches, home soil offers a vital platform for both established names and rising aspirants to refine their rhythm and chase much-needed ranking points.\n\nLocal crowds bring tremendous energy to the venue as India's leading singles contenders and doubles combinations look to make early statements. The competition provides a rigorous examination of depth, testing physical resilience and tactical sharpness right as players navigate the demands of a packed BWF circuit.",
+  "stakes": "This week in Cuttack offers India's top shuttlers a vital platform to showcase home dominance and gather critical ranking momentum.",
+  "summary": "As the Odisha Masters lands in Cuttack, India fields a robust contingent ready to make a strong impact on home soil. Headlined by elite doubles pairing Satwik & Chirag alongside seasoned stars like PV Sindhu and Lakshya Sen, the squad brings a mix of world-class pedigree and fierce determination.\n\nWith players fine-tuning their form as the global calendar progresses, local favorites like Malvika Bansod are primed to leverage the home-turf advantage. The opening rounds promise intense battles as India's finest look to establish dominance.",
   "indiaContingent": [
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
-      "rank": 6,
+      "rank": 4,
       "draw": "R32 — TBD",
       "note": "Top-ranked Indian pair"
     },
@@ -44,20 +44,20 @@
       "note": "Potential top seed"
     },
     {
-      "playerSlug": "treesa-gayatri",
-      "name": "Treesa & Gayatri",
-      "discipline": "Women's Doubles",
-      "rank": 15,
-      "draw": "R32 — TBD",
-      "note": "Building momentum"
-    },
-    {
       "playerSlug": "lakshya-sen",
       "name": "Lakshya Sen",
       "discipline": "Men's Singles",
-      "rank": 11,
+      "rank": 10,
       "draw": "R32 — TBD",
       "note": "Seeking consistent form"
+    },
+    {
+      "playerSlug": "treesa-gayatri",
+      "name": "Treesa & Gayatri",
+      "discipline": "Women's Doubles",
+      "rank": 16,
+      "draw": "R32 — TBD",
+      "note": "Building momentum"
     },
     {
       "playerSlug": "hs-prannoy",
