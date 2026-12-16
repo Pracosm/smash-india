@@ -24,14 +24,14 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India kicks off the 2027 World Tour with a formidable squad looking to plant an early marker at badminton's toughest Super 1000 stage.",
-  "summary": "The badminton world turns its eyes to Kuala Lumpur for the first major test of the 2027 season, and India arrives with a battle-hardened squad ready to make an early statement. Led by world-class spearheads like PV Sindhu and the dynamic pair of Satwiksairaj Rankireddy and Chirag Shetty, the contingent balances seasoned campaigners with hungry contenders eager to claim elite Super 1000 glory.\n\nAs the draws unfold at the Axiata Arena, India's top names face demanding early hurdles against a global field hunting for early momentum. With ranking points and prestige at an absolute premium, how this contingent navigates the opening rounds will set the tone for the grueling months ahead.",
+  "stakes": "India's elite shuttlers kick off the high-stakes 2027 World Tour season at the Malaysia Open, desperate to translate late-year momentum into early Super 1000 silverware.",
+  "summary": "As the badminton world turns its focus toward Kuala Lumpur for the prestigious Malaysia Open, India's contingent arrives carrying a mix of soaring ambitions and hard-earned lessons from the recent World Tour Finals. Leading the charge is the dynamic men's doubles pair of Satwiksairaj Rankireddy and Chirag Shetty, alongside singles stalwarts PV Sindhu and Lakshya Sen, all eager to set the tone for the new season. Sen, in particular, looks to build upon his impressive late-year form where his trademark net attacks baffled elite opponents.\n\nWhile expectations remain high for the country's top tier, veterans like HS Prannoy and rising challengers such as Malvika Bansod and the women's doubles duo Treesa Jolly and Gayatri Gopichand are hungry to break deep into the draw. With the Super 1000 event offering no easy early-round fixtures, Indian contenders will need to hit the ground running to navigate tricky opening hurdles and mount a serious title challenge in the Malaysian capital.",
   "indiaContingent": [
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
-      "rank": 5,
+      "rank": 6,
       "draw": "R32 — TBD",
       "note": "Leading India's doubles gold charge"
     },
@@ -39,7 +39,7 @@
       "playerSlug": "pv-sindhu",
       "name": "PV Sindhu",
       "discipline": "Women's Singles",
-      "rank": 6,
+      "rank": 5,
       "draw": "R32 — TBD",
       "note": "Looking for a fast start"
     },
@@ -47,7 +47,7 @@
       "playerSlug": "lakshya-sen",
       "name": "Lakshya Sen",
       "discipline": "Men's Singles",
-      "rank": 11,
+      "rank": 9,
       "draw": "R32 — TBD",
       "note": "Spearheading the men's singles attack"
     },
@@ -55,7 +55,7 @@
       "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "rank": 20,
+      "rank": 19,
       "draw": "R32 — TBD",
       "note": "Looking to break deep"
     },
