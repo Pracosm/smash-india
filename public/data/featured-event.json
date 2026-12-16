@@ -1,19 +1,19 @@
 {
-  "slug": "odisha-masters",
-  "name": "Odisha Masters",
-  "edition": "2026",
-  "fullName": "Odisha Masters",
-  "grade": "Super 100",
-  "city": "Cuttack",
-  "flag": "🇮🇳",
-  "dates": "Dec 8 – Dec 13, 2026",
-  "startsAt": "2026-12-08T09:00:00+05:30",
-  "endsAt": "2026-12-14T03:30:00.000Z",
+  "slug": "malaysia-open",
+  "name": "Malaysia Open",
+  "edition": "2027",
+  "fullName": "Malaysia Open",
+  "grade": "Super 1000",
+  "city": "Kuala Lumpur",
+  "flag": "🇨🇳",
+  "dates": "Jan 21 – Jan 31, 2027",
+  "startsAt": "2027-01-21T09:00:00+08:00",
+  "endsAt": "2027-01-27T01:00:00.000Z",
   "drawSize": 32,
   "disciplines": 5,
-  "bwfUrl": "https://bwfworldtour.bwfbadminton.com/calendar/",
+  "bwfUrl": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026",
   "venue": {
-    "name": "Jawaharlal Nehru Indoor Stadium",
+    "name": "Unifi Arena",
     "blurb": ""
   },
   "broadcasters": [
@@ -24,16 +24,16 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "This week in Cuttack offers India's top shuttlers a vital platform to showcase home dominance and gather critical ranking momentum.",
-  "summary": "As the Odisha Masters lands in Cuttack, India fields a robust contingent ready to make a strong impact on home soil. Headlined by elite doubles pairing Satwik & Chirag alongside seasoned stars like PV Sindhu and Lakshya Sen, the squad brings a mix of world-class pedigree and fierce determination.\n\nWith players fine-tuning their form as the global calendar progresses, local favorites like Malvika Bansod are primed to leverage the home-turf advantage. The opening rounds promise intense battles as India's finest look to establish dominance.",
+  "stakes": "India kicks off the 2027 World Tour with a formidable squad looking to plant an early marker at badminton's toughest Super 1000 stage.",
+  "summary": "The badminton world turns its eyes to Kuala Lumpur for the first major test of the 2027 season, and India arrives with a battle-hardened squad ready to make an early statement. Led by world-class spearheads like PV Sindhu and the dynamic pair of Satwiksairaj Rankireddy and Chirag Shetty, the contingent balances seasoned campaigners with hungry contenders eager to claim elite Super 1000 glory.\n\nAs the draws unfold at the Axiata Arena, India's top names face demanding early hurdles against a global field hunting for early momentum. With ranking points and prestige at an absolute premium, how this contingent navigates the opening rounds will set the tone for the grueling months ahead.",
   "indiaContingent": [
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
-      "rank": 4,
+      "rank": 5,
       "draw": "R32 — TBD",
-      "note": "Top-ranked Indian pair"
+      "note": "Leading India's doubles gold charge"
     },
     {
       "playerSlug": "pv-sindhu",
@@ -41,23 +41,23 @@
       "discipline": "Women's Singles",
       "rank": 6,
       "draw": "R32 — TBD",
-      "note": "Potential top seed"
+      "note": "Looking for a fast start"
     },
     {
       "playerSlug": "lakshya-sen",
       "name": "Lakshya Sen",
       "discipline": "Men's Singles",
-      "rank": 10,
+      "rank": 11,
       "draw": "R32 — TBD",
-      "note": "Seeking consistent form"
+      "note": "Spearheading the men's singles attack"
     },
     {
       "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "rank": 16,
+      "rank": 20,
       "draw": "R32 — TBD",
-      "note": "Building momentum"
+      "note": "Looking to break deep"
     },
     {
       "playerSlug": "hs-prannoy",
@@ -65,7 +65,7 @@
       "discipline": "Men's Singles",
       "rank": 24,
       "draw": "R32 — TBD",
-      "note": "Veteran presence"
+      "note": "Veteran presence in main draw"
     },
     {
       "playerSlug": "malvika-bansod",
@@ -73,7 +73,7 @@
       "discipline": "Women's Singles",
       "rank": 31,
       "draw": "R32 — TBD",
-      "note": "Home turf advantage"
+      "note": "Chasing a major upset"
     }
   ]
 }
