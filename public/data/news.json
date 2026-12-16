@@ -1,32 +1,52 @@
 [
   {
-    "slug": "mens-singles-landscape-2027-badminton-preview",
-    "kicker": "Preview",
-    "title": "One-man tyranny or too many challengers: What will men's singles look like in 2027?",
-    "time": "2d ago",
-    "read": "4 min",
-    "importance_score": 5,
-    "indian_angle": "Indian fans are closely watching the post-Axelsen era to see which rising Indian shuttlers can stake their claim at the world stage.",
-    "summary": "An analytical look at how men's singles badminton is shaping up in 2027 following the retirement of two-time Olympic champion Viktor Axelsen."
-  },
-  {
-    "slug": "axar-patel-breaks-into-top-10-odi-bowlers",
+    "slug": "amit-mishra-breaks-into-top-10-odi-bowlers",
     "kicker": "Ranking",
-    "title": "Axar Patel breaks into top-10 ODI bowlers list",
+    "title": "Axar Patel and Amit Mishra make waves in international rankings",
     "time": "Yesterday",
     "read": "3 min",
-    "importance_score": 4,
-    "indian_angle": "Indian cricket enthusiasts celebrate Axar Patel's rise as he becomes the highest-ranked Indian bowler in the latest ICC ODI standings.",
-    "summary": "All-rounder Axar Patel made notable gains in the ICC rankings after stellar performances for the national team."
+    "importance_score": 5,
+    "indian_angle": "Indian spin stalwarts making giant strides in the global bowling charts directly boosts national team pride.",
+    "summary": "Reviewing the stellar bowling performances that propelled Indian spinners up the ICC ladder."
   },
   {
-    "slug": "amit-mishra-five-for-spins-india-to-series-win",
+    "slug": "rohit-sharma-179-lights-up-bengaluru-odi",
     "kicker": "Match Report",
-    "title": "Amit Mishra five-for spins India to series win against New Zealand",
+    "title": "Rohit Sharma's magnificent 179 powers India to level series against Sri Lanka",
     "time": "Yesterday",
     "read": "5 min",
+    "importance_score": 9,
+    "indian_angle": "As fans of Indian cricket, seeing Rohit blast consecutive centuries keeps national momentum at an all-time high.",
+    "summary": "Rohit Sharma smashed 179 off 122 balls as India posted 397/8 to draw level in the ODI series."
+  },
+  {
+    "slug": "harmanpreet-kaur-ton-powers-india-win",
+    "kicker": "Match Report",
+    "title": "Harmanpreet Kaur century steers Indian women to victory in Paarl ODI",
+    "time": "Yesterday",
+    "read": "4 min",
+    "importance_score": 8,
+    "indian_angle": "The Indian women's cricket team captain continues to deliver masterclasses on foreign soil.",
+    "summary": "A brilliant hundred by Harmanpreet Kaur laid the foundation for an 80-run win over South Africa."
+  },
+  {
+    "slug": "vinesh-phogat-faces-setback-in-comeback-bid",
+    "kicker": "Feature",
+    "title": "Vinesh Phogat faces fresh hurdles in long-awaited return to the mat",
+    "time": "Yesterday",
+    "read": "4 min",
     "importance_score": 6,
-    "indian_angle": "Fans relive Amit Mishra's magical spell that sealed a memorable home ODI series victory for India.",
-    "summary": "Leg-spinner Amit Mishra finished with stunning figures of 5/18 to guide India to a 190-run win in the series decider."
+    "indian_angle": "Indian wrestling fans closely follow every twist and turn in Vinesh Phogat's inspirational career path.",
+    "summary": "An emotional and difficult outing at the Haryana state championship leaves Vinesh searching for answers."
+  },
+  {
+    "slug": "india-reaches-world-squash-team-championship-quarters",
+    "kicker": "Result",
+    "title": "Indian men's squash team powers into World Championship quarterfinals",
+    "time": "Yesterday",
+    "read": "3 min",
+    "importance_score": 7,
+    "indian_angle": "Indian athletes making deep runs in global team tournaments showcase the nation's rising multi-sport prowess.",
+    "summary": "The Indian men's squash squad secured a spot in the last eight with gritty performances."
   }
 ]
