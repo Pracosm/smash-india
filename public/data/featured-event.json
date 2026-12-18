@@ -24,17 +24,9 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India's elite players look to stamp their authority on the new BWF season and build early momentum toward LA 2028.",
-  "summary": "As the badminton elite converge on Kuala Lumpur for the first Super 1000 event of the season, India’s campaign arrives under a cloud of transition and high stakes. PV Sindhu leads the women’s singles entry following recent news that her coach, Agus Dwi Santoso Irwansyah, will be moving on as his contract concludes—adding an extra layer of urgency for the two-time Olympic medallist as she searches for a fast start toward the 2028 Los Angeles Games.\n\nMeanwhile, the dynamic men's doubles pair of Satwiksairaj Rankireddy and Chirag Shetty spearhead the challenge alongside seasoned campaigners like Lakshya Sen and HS Prannoy. With the draw size set at 32 and early round matchups looming large, India's top stars will need to hit the ground running against formidable fields if they are to make a deep run in the Malaysian capital.",
+  "stakes": "India's elite look to stamp their authority early in the season's premier Super 1000 showdown.",
+  "summary": "As the badminton elite converge on Kuala Lumpur for the first Super 1000 event of the season, India's campaign enters a fascinating phase of renewal. Led by world number five PV Sindhu and men's singles standout Lakshya Sen—who arrives riding the momentum of a stellar late-season run—the contingent is looking to make an immediate statement on the BWF World Tour. With fresh tactical mindsets and renewed vigor, India's top stars are aiming to navigate a treacherous opening week in Malaysia.",
   "indiaContingent": [
-    {
-      "playerSlug": "satwik-chirag",
-      "name": "Satwik & Chirag",
-      "discipline": "Men's Doubles",
-      "rank": 6,
-      "draw": "R32 — TBD",
-      "note": "Leading India's doubles gold charge"
-    },
     {
       "playerSlug": "pv-sindhu",
       "name": "PV Sindhu",
@@ -50,6 +42,14 @@
       "rank": 9,
       "draw": "R32 — TBD",
       "note": "Spearheading the men's singles attack"
+    },
+    {
+      "playerSlug": "satwik-chirag",
+      "name": "Satwik & Chirag",
+      "discipline": "Men's Doubles",
+      "rank": 6,
+      "draw": "R32 — TBD",
+      "note": "Leading India's doubles gold charge"
     },
     {
       "playerSlug": "treesa-gayatri",
