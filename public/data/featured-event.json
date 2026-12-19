@@ -24,8 +24,8 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "India's elite look to stamp their authority early in the season's premier Super 1000 showdown.",
-  "summary": "As the badminton elite converge on Kuala Lumpur for the first Super 1000 event of the season, India's campaign enters a fascinating phase of renewal. Led by world number five PV Sindhu and men's singles standout Lakshya Sen—who arrives riding the momentum of a stellar late-season run—the contingent is looking to make an immediate statement on the BWF World Tour. With fresh tactical mindsets and renewed vigor, India's top stars are aiming to navigate a treacherous opening week in Malaysia.",
+  "stakes": "India's top stars look to set an early marker for the new season at the year's opening Super 1000 showdown.",
+  "summary": "As the badminton world turns its focus to Kuala Lumpur for the first Super 1000 event of the season, India’s elite contingent arrives with high ambitions and renewed tactical direction. PV Sindhu spearheads the women’s challenge under the watchful eyes of her new coaching setup, aiming for a swift start to her LA Olympics qualifying campaign. Meanwhile, the men’s division features seasoned campaigners like Lakshya Sen and HS Prannoy alongside the formidable doubles pairing of Satwik and Chirag, who remain firmly positioned among the global elite.\n\nPreparations have been intense across the board, with players fine-tuning their strokes ahead of what promises to be a ferocious opening week. While the official main draw matchups are yet to be fully revealed, India’s stalwarts are conditioning themselves for early tests against the world's best—bringing both current world rankings and deep tactical hunger into the Malaysian capital.",
   "indiaContingent": [
     {
       "playerSlug": "pv-sindhu",
@@ -36,20 +36,20 @@
       "note": "Looking for a fast start"
     },
     {
-      "playerSlug": "lakshya-sen",
-      "name": "Lakshya Sen",
-      "discipline": "Men's Singles",
-      "rank": 9,
-      "draw": "R32 — TBD",
-      "note": "Spearheading the men's singles attack"
-    },
-    {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
       "discipline": "Men's Doubles",
       "rank": 6,
       "draw": "R32 — TBD",
       "note": "Leading India's doubles gold charge"
+    },
+    {
+      "playerSlug": "lakshya-sen",
+      "name": "Lakshya Sen",
+      "discipline": "Men's Singles",
+      "rank": 9,
+      "draw": "R32 — TBD",
+      "note": "Spearheading the men's singles attack"
     },
     {
       "playerSlug": "treesa-gayatri",
