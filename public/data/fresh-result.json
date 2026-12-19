@@ -1,9 +1,9 @@
 {
-  "tag": "RESULT",
-  "event": "Senior National Badminton Championships",
+  "tag": "SEMIFINALISTS",
+  "event": "BWF World Tour Finals",
   "discipline": "Men's Singles",
-  "winner": "PV Sindhu",
-  "loser": "Opponent Placeholder",
-  "score": "21-15, 21-12",
-  "when": "Today"
+  "winner": "Anders Antonsen",
+  "loser": "Lakshya Sen",
+  "score": "21-18, 21-14",
+  "when": "1d ago"
 }
