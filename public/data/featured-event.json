@@ -24,17 +24,9 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "The Malaysia Open serves as the ultimate early-season litmus test for India's elite as they battle for crucial Super 1000 ranking points and momentum.",
-  "summary": "The **Malaysia Open** arrives as the traditional curtain-raiser for the new badminton season, bringing elite contenders to Kuala Lumpur for the first major Super 1000 showdown. India's contingent enters this campaign with a mix of veteran stability and renewed tactical ambitions across disciplines. With reigning world-class pairings and singles spearheads adjusting to fresh coaching setups and rankings, the squad is primed for a rigorous test right out of the blocks.\n\nLeading the charge, **PV Sindhu** arrives at World No. 7 after exploring fresh coaching dynamics, eager to establish early momentum in the new season. Meanwhile, **Satwik & Chirag** spearhead the men's doubles challenge from World No. 6, carrying the nation's highest hopes for a deep title run. Alongside singles stalwarts **Lakshya Sen** and **HS Prannoy**, the Indian contingent faces a demanding draw where every opening match serves as a high-stakes battle against the world's best.",
+  "stakes": "India's elite shuttlers look to stamp their authority early in the season at the year's first Super 1000 showdown.",
+  "summary": "As the badminton world turns its focus to the prestigious Malaysia Open in Kuala Lumpur, the Indian contingent arrives looking to lay down an early marker in the Super 1000 calendar. Led by seasoned campaigners like **PV Sindhu** and **HS Prannoy**, alongside the ever-dangerous **Lakshya Sen** in men's singles, the squad brings a blend of veteran grit and explosive recent form.\n\nAll eyes will be firmly fixed on **Satwik & Chirag**, who spearhead India's gold medal ambitions in men's doubles following a stellar run of consistency on the tour. Meanwhile, women's doubles pair **Treesa & Gayatri** and singles contender **Malvika Bansod** round out a strong traveling party, eager to carve out deep runs and navigate potential early-round minefields in the opening weeks of the new season.",
   "indiaContingent": [
-    {
-      "playerSlug": "pv-sindhu",
-      "name": "PV Sindhu",
-      "discipline": "Women's Singles",
-      "rank": 7,
-      "draw": "R32 — TBD",
-      "note": "Looking for a fast start"
-    },
     {
       "playerSlug": "satwik-chirag",
       "name": "Satwik & Chirag",
@@ -42,6 +34,14 @@
       "rank": 6,
       "draw": "R32 — TBD",
       "note": "Leading India's doubles gold charge"
+    },
+    {
+      "playerSlug": "pv-sindhu",
+      "name": "PV Sindhu",
+      "discipline": "Women's Singles",
+      "rank": 7,
+      "draw": "R32 — TBD",
+      "note": "Looking for a fast start"
     },
     {
       "playerSlug": "lakshya-sen",
