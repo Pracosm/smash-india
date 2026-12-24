@@ -24,17 +24,9 @@
   ],
   "recentChampions": [],
   "indiaHistory": [],
-  "stakes": "A strong opening statement in Kuala Lumpur will set the tone for India's 2027 international campaign and the long road toward LA 2028.",
-  "summary": "India's elite shuttlers arrive in Kuala Lumpur for the Malaysia Open, eager to kick off the new season with statement performances at the first Super 1000 event. PV Sindhu and Lakshya Sen spearhead the singles campaigns after building strong momentum through late-year runs, while Satwik and Chirag lead the charge in men's doubles aiming to set the tone for the entire squad.\n\nPreparations come amid a backdrop of high-level strategic shifts, with the Badminton Association of India actively fortifying its coaching structures and looking toward the 2028 Olympic cycle. With draws yet to be fully finalized for every opener, the contingent faces the usual gauntlet of early-round tests against world-class fields where sharpness from the very first shuttle will be paramount.",
+  "stakes": "The Malaysia Open serves as the ultimate early-season litmus test for India's elite stars as they chase prestigious Super 1000 glory in Kuala Lumpur.",
+  "summary": "As the badminton world shifts its gaze toward Kuala Lumpur for the first major test of the season, the Indian contingent arrives at the Malaysia Open with a blend of proven experience and eager ambition. Headlined by veteran spearheads and formidable doubles pairs, the squad is looking to make an immediate impact at the Super 1000 event. With rankings finely balanced and early-round draws still unfolding, every match on the opening days carries immense weight for players striving to set the tone for the year ahead.",
   "indiaContingent": [
-    {
-      "playerSlug": "satwik-chirag",
-      "name": "Satwik & Chirag",
-      "discipline": "Men's Doubles",
-      "rank": 4,
-      "draw": "R32 — TBD",
-      "note": "Leading India's doubles gold charge"
-    },
     {
       "playerSlug": "pv-sindhu",
       "name": "PV Sindhu",
@@ -52,10 +44,18 @@
       "note": "Spearheading the men's singles attack"
     },
     {
+      "playerSlug": "satwik-chirag",
+      "name": "Satwik & Chirag",
+      "discipline": "Men's Doubles",
+      "rank": 6,
+      "draw": "R32 — TBD",
+      "note": "Leading India's doubles gold charge"
+    },
+    {
       "playerSlug": "treesa-gayatri",
       "name": "Treesa & Gayatri",
       "discipline": "Women's Doubles",
-      "rank": 16,
+      "rank": 19,
       "draw": "R32 — TBD",
       "note": "Looking to break deep"
     },
