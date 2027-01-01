@@ -1,12 +1,52 @@
 [
   {
-    "slug": "bwf-world-tour-finals",
-    "date": "DEC 09",
-    "name": "BWF World Tour Finals",
-    "grade": "BWF Finals",
-    "city": "Hangzhou",
-    "flag": "🇨🇳",
+    "slug": "malaysia-open",
+    "date": "JAN 21",
+    "name": "Malaysia Open",
+    "grade": "Super 1000",
+    "city": "Kuala Lumpur",
+    "flag": "🇲🇾",
     "soon": true,
-    "bwfUrl": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026"
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5227/petronas-malaysia-open-2026/results/"
+  },
+  {
+    "slug": "india-open",
+    "date": "FEB 02",
+    "name": "India Open",
+    "grade": "Super 750",
+    "city": "New Delhi",
+    "flag": "🇮🇳",
+    "soon": false,
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5269/yonex-sunrise-india-open-2026/results/"
+  },
+  {
+    "slug": "indonesia-masters",
+    "date": "FEB 09",
+    "name": "Indonesia Masters",
+    "grade": "Super 500",
+    "city": "Jakarta",
+    "flag": "🇮🇩",
+    "soon": false,
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5529/daihatsu-indonesia-masters-2026/results/"
+  },
+  {
+    "slug": "thailand-masters",
+    "date": "FEB 16",
+    "name": "Thailand Masters",
+    "grade": "Super 300",
+    "city": "Bangkok",
+    "flag": "🇹🇭",
+    "soon": false,
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5226/princess-sirivannavari-thailand-masters-2026/results/"
+  },
+  {
+    "slug": "german-open",
+    "date": "FEB 23",
+    "name": "German Open",
+    "grade": "Super 500",
+    "city": "Mülheim",
+    "flag": "🇩🇪",
+    "soon": false,
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5246/yonex-german-open-2026/results/"
   }
 ]
