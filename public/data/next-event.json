@@ -1,12 +1,12 @@
 {
-  "name": "Malaysia Open",
-  "grade": "Super 1000",
-  "city": "Kuala Lumpur",
-  "venue": "Unifi Arena",
-  "dates": "Jan 21 – Jan 31, 2027",
-  "startsAt": "2027-01-21T09:00:00+08:00",
+  "name": "India Open",
+  "grade": "Super 750",
+  "city": "New Delhi",
+  "venue": "TBC",
+  "dates": "Feb 2 – Feb 7, 2027",
+  "startsAt": "2027-02-02T09:00:00+05:30",
   "indiaInDraw": 12,
   "disciplines": 5,
-  "blurb": "India's top shuttlers kick off the Super 1000 season seeking crucial early ranking points under the new 3x15 scoring system. Strong representation across singles and doubles aims to make an immediate impact.",
+  "blurb": "India's top shuttlers look to defend home turf and rack up crucial ranking points on home soil. Expect high-intensity battles across all categories.",
   "broadcaster": "Sony Sports · JioHotstar"
 }

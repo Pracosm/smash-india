@@ -1,22 +1,12 @@
 [
   {
-    "slug": "malaysia-open",
-    "date": "JAN 21",
-    "name": "Malaysia Open",
-    "grade": "Super 1000",
-    "city": "Kuala Lumpur",
-    "flag": "🇲🇾",
-    "soon": true,
-    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5227/petronas-malaysia-open-2026/results/"
-  },
-  {
     "slug": "india-open",
     "date": "FEB 02",
     "name": "India Open",
     "grade": "Super 750",
     "city": "New Delhi",
     "flag": "🇮🇳",
-    "soon": false,
+    "soon": true,
     "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5269/yonex-sunrise-india-open-2026/results/"
   },
   {
@@ -48,5 +38,15 @@
     "flag": "🇩🇪",
     "soon": false,
     "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5246/yonex-german-open-2026/results/"
+  },
+  {
+    "slug": "all-england-open",
+    "date": "MAR 04",
+    "name": "All England Open",
+    "grade": "Super 1000",
+    "city": "Birmingham",
+    "flag": "🇬🇧",
+    "soon": false,
+    "bwfUrl": "https://bwfworldtour.bwfbadminton.com/tournament/5515/yonex-all-england-open-badminton-championships-2026/results/"
   }
 ]
